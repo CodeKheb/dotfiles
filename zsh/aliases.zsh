@@ -35,4 +35,4 @@ alias java17="sudo archlinux-java set java-17-openjdk"
 alias espresso="$HOME/projects/ESPresso/app/ESPresso/src-tauri/target/debug/espresso"
 
 # CS50x
-alias make50=\'make CC=clang CFLAGS=-fsanitize=signed-integer-overflow -fsanitize=undefined -ggdb3 -O0 -std=c11 -Wall -Werror -Wextra -Wno-sign-compare -Wno-unused-parameter -Wno-unused-variable -Wshadow LDLIBS=-lcrypt -lcs50 -lm\'
+alias make50='make CC=clang CFLAGS=-fsanitize=signed-integer-overflow -fsanitize=undefined -ggdb3 -O0 -std=c11 -Wall -Werror -Wextra -Wno-sign-compare -Wno-unused-parameter -Wno-unused-variable -Wshadow LDLIBS=-lcrypt -lcs50 -lm\'
